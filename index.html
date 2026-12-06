@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUXARO | Parfüm decant</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#151518;--gold:#d8b56b;--text:#f5f1e8;--muted:#aaa6a0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+header{padding:28px 18px 22px;text-align:center;border-bottom:1px solid #29282a}
+.logo{font-size:34px;letter-spacing:7px;color:var(--gold);font-weight:700}
+.tag{font-size:11px;letter-spacing:3px;color:var(--muted);margin-top:8px}
+.hero{padding:38px 20px;text-align:center;background:linear-gradient(145deg,#191719,#09090a)}
+.hero h1{font-size:29px;line-height:1.15;margin:0 0 12px}
+.hero p{color:var(--muted);line-height:1.5;margin:0 auto 22px;max-width:420px}
+.btn{display:inline-block;padding:13px 20px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:3px;font-weight:700}
+section{padding:28px 16px;max-width:900px;margin:auto}
+h2{font-size:20px;letter-spacing:2px;color:var(--gold);margin:0 0 18px}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid #29282a;border-radius:8px;overflow:hidden}
+.bottle{height:145px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#292327,#101012)}
+.atom{width:48px;height:88px;border:1px solid #c6a35e;border-radius:8px 8px 12px 12px;background:linear-gradient(90deg,#191919,#3a3020,#191919);position:relative}
+.atom:before{content:"";position:absolute;width:18px;height:14px;background:#b8b8b8;top:-15px;left:14px;border-radius:3px}
+.atom:after{content:"LUXARO";position:absolute;top:36px;left:3px;right:3px;font-size:7px;text-align:center;color:#d8b56b;letter-spacing:1px}
+.info{padding:13px}.name{font-weight:700;font-size:14px}.desc{font-size:12px;color:var(--muted);margin:7px 0 12px;min-height:28px}.price{color:var(--gold);font-weight:700;margin-bottom:12px}
+.order{display:block;text-align:center;background:var(--gold);color:#111;text-decoration:none;padding:10px;border-radius:3px;font-size:12px;font-weight:700}
+.note{font-size:13px;color:var(--muted);line-height:1.6}
+.steps{display:grid;gap:10px}.step{padding:14px;background:var(--panel);border-left:2px solid var(--gold);font-size:14px}
+footer{text-align:center;padding:25px 15px;color:var(--muted);border-top:1px solid #29282a;font-size:12px}
+@media(min-width:600px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header><div class="logo">LUXARO</div><div class="tag">DISCOVER YOUR NEXT SCENT</div></header>
+<div class="hero">
+<h1>Luxus illatok.<br>Kis kiszerelésben.</h1>
+<p>Próbáld ki kedvenc parfümjeidet 3, 5 vagy 10 ml-es decant kiszerelésben.</p>
+<a class="btn" href="#parfumok">Parfümök megtekintése</a>
+</div>
+<section id="parfumok">
+<h2>PARFÜMÖK</h2>
+<div class="products">
+<div class="card"><div class="bottle"><div class="atom"></div></div><div class="info"><div class="name">Parfüm #1</div><div class="desc">Elegáns, karakteres illat</div><div class="price">5 ml · 250 грн</div><a class="order" href="#rendeles">RENDELÉS PRIVÁTBAN</a></div></div>
+<div class="card"><div class="bottle"><div class="atom"></div></div><div class="info"><div class="name">Parfüm #2</div><div class="desc">Friss, mindennapi illat</div><div class="price">5 ml · 250 грн</div><a class="order" href="#rendeles">RENDELÉS PRIVÁTBAN</a></div></div>
+<div class="card"><div class="bottle"><div class="atom"></div></div><div class="info"><div class="name">Parfüm #3</div><div class="desc">Meleg, édes illat</div><div class="price">5 ml · 250 грн</div><a class="order" href="#rendeles">RENDELÉS PRIVÁTBAN</a></div></div>
+</div>
+<p class="note">A terméknevek és árak mintaadatok. Rendelés előtt kérdezz rá az aktuális készletre.</p>
+</section>
+<section id="rendeles">
+<h2>HOGYAN RENDELJ?</h2>
+<div class="steps">
+<div class="step">1. Válaszd ki a parfümöt és a kiszerelést.</div>
+<div class="step">2. Írj privát üzenetet a rendeléshez.</div>
+<div class="step">3. A rendelés megerősítéséhez 50 грн előleg kérhető.</div>
+<div class="step">4. A fennmaradó összeget utánvéttel fizetheted átvételkor.</div>
+</div>
+<p class="note">A szállítás díja külön fizetendő. Az előleg és a lemondás feltételeit rendelés előtt egyeztetjük.</p>
+</section>
+<footer>LUXARO · PARFÜM DECANT<br>Illatok, amelyeket érdemes felfedezni.</footer>
+</body>
+</html>
